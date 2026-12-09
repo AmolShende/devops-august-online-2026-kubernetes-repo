@@ -1,9 +1,11 @@
+
 apiVersion: v1
 kind: Pod
 metadata:
   name: mypod1          # Name of POD
   labels:
-    app: myapp         # label on POD
+    app: myapp
+    env: dev         # label on POD
 spec:                  # Specification for container.
   containers:
   - name: con1
